@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Bistro & Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1517840901100-8179e982ad91?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .card-img-top { height: 250px; object-fit: cover; }
+        .navbar-brand { font-weight: bold; font-size: 1.5rem; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">GRAND BISTRO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Dining</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-warning ms-lg-3" href="#book">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-2">Experience Luxury & Taste</h1>
+            <p class="lead">The finest stay and gourmet dining in the heart of the city.</p>
+            <a href="#menu" class="btn btn-warning btn-lg px-4 mt-3">Explore Menu</a>
+        </div>
+    </header>
+
+    <section class="container my-5" id="rooms">
+        <h2 class="text-center mb-5">Our Luxury Suites</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Deluxe Room">
+                    <div class="card-body">
+                        <h5 class="card-title">Deluxe Suite</h5>
+                        <p class="card-text">King-sized bed with a panoramic city view and premium amenities.</p>
+                        <p class="text-warning fw-bold">$199 / Night</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Executive Room">
+                    <div class="card-body">
+                        <h5 class="card-title">Executive Room</h5>
+                        <p class="card-text">Perfect for business travelers with dedicated workspace and high-speed Wi-Fi.</p>
+                        <p class="text-warning fw-bold">$250 / Night</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Penthouse">
+                    <div class="card-body">
+                        <h5 class="card-title">The Penthouse</h5>
+                        <p class="card-text">Ultimate luxury with a private balcony and personal concierge service.</p>
+                        <p class="text-warning fw-bold">$500 / Night</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5" id="menu">
+        <div class="container">
+            <h2 class="text-center mb-5">Chef's Specials</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=100&q=80" class="rounded-circle me-3" width="80" height="80" alt="Salad">
+                        <div>
+                            <h6>Grilled Salmon Salad <span class="float-end text-warning">$24</span></h6>
+                            <p class="small text-muted mb-0">Fresh Atlantic salmon with organic greens.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=100&q=80" class="rounded-circle me-3" width="80" height="80" alt="Pizza">
+                        <div>
+                            <h6>Artisan Truffle Pizza <span class="float-end text-warning">$18</span></h6>
+                            <p class="small text-muted mb-0">Hand-rolled dough with black truffle oil.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>&copy; 2026 Grand Bistro & Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
